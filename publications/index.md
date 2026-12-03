@@ -4,7 +4,7 @@ title: Publications and Reports
 
 #### 2027
 
-[C91] Chedotel, Benjamin; Mercat, Alexandre; Berry, François; Marty, Thibaut; Pelcat, Maxime (2027), "End-of-Life of Electronics Products: What Do Non-retrieved Materials Become", Workshop on Efficiency, Longevity, and Circularity for more sustainable cOMputing (WelCOM), HiPEAC Conference 2027, Glasgow, UK, 2027.
+[C91] Chedotel, Benjamin; Mercat, Alexandre; Berry, François; Marty, Thibaut; Pelcat, Maxime (2027), "End-of-Life of Electronics Products: What Do Non-retrieved Materials Become?", Workshop on Efficiency, Longevity, and Circularity for more sustainable cOMputing (WelCOM), HiPEAC Conference 2027, Glasgow, UK, 2027.
 
 [C90] Chedotel, Benjamin; Marty, Thibaut; Berry, François; Mercat, Alexandre; Pelcat, Maxime (2027), "Grid-Agnostic Quantification of Digital Systems Carbon Footprint", Design, Automation and Test in Europe (DATE), Dresden, Germany, 2027.
 
